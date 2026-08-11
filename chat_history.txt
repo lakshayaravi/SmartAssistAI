@@ -1,0 +1,26 @@
+User: what is artificial intelligence?
+Bot: AI is learning continuously ?
+User: tell me a programming joke
+Bot: AI will never replace humans... unless WiFi is strong ?
+User: generate a secure password
+Bot: Generated Password: Iz34bWEzQK
+User: can you motivate me?
+Bot: You are stronger than you think. Keep going 
+User: what is cloud computing?
+Bot: Cloud Computing provides online storage and computing services 
+User: check internet connection
+Bot: Internet is connected ?
+User: hello
+Bot: Hello! Nice to meet you ?
+User: what is artificial intelligence?
+Bot: Interesting question ?
+User: tell me a programming joke
+Bot: Why do programmers hate nature? Too many bugs ?
+User: generate a secure password
+Bot: Generated Password: uwIXnL6IwY
+User: can you motivate me?
+Bot: You are stronger than you think. Keep going 
+User: what is cloud computing?
+Bot: Cloud Computing provides online storage and computing services 
+User: check internet connection
+Bot: Internet is connected ?

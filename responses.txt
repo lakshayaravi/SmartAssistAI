@@ -1,0 +1,69 @@
+java=Java is a powerful object-oriented programming language used for desktop, web, and mobile applications ☕
+python=Python is widely used in Artificial Intelligence, Machine Learning, and Data Science 
+ai=Artificial Intelligence enables machines to simulate human intelligence 
+machine learning=Machine Learning allows systems to learn automatically from data 
+nlp=Natural Language Processing helps computers understand human language 
+chatbot=A chatbot is an AI software that interacts with users automatically 
+html=HTML is used to structure web pages 
+css=CSS is used to style and design websites 
+javascript=JavaScript makes websites interactive 
+database=A database stores and manages information efficiently
+mysql=MySQL is a popular relational database management system 
+cyber security=Cyber Security protects systems and networks from hackers 
+cloud computing=Cloud Computing provides online storage and computing services 
+data science=Data Science extracts meaningful insights from data 
+robotics=Robotics combines AI and machines to automate tasks 
+internet=The Internet connects millions of devices worldwide 
+technology=Technology is continuously evolving and changing the world 
+software=Software is a set of programs used to perform tasks on computers 
+hardware=Hardware refers to the physical components of a computer 
+algorithm=An algorithm is a step-by-step procedure to solve problems 
+compiler=A compiler converts source code into machine code 
+operating system=An Operating System manages computer hardware and software
+linux=Linux is a powerful open-source operating system 
+windows=Windows is one of the most popular operating systems worldwide 
+android=Android is a mobile operating system developed by Google 
+apple=Apple is famous for innovative products like iPhone and Mac 
+google=Google is the world's largest search engine 
+microsoft=Microsoft developed Windows and many software products 
+elon musk=Elon Musk is known for Tesla, SpaceX, and AI innovations 
+tesla=Tesla develops electric vehicles and advanced technologies 
+spacex=SpaceX focuses on space exploration and rocket technology 
+coding=Coding is the process of writing instructions for computers 
+programming=Programming helps create software, websites, and application
+developer=A developer creates software applications and systems 
+engineer=Engineers solve real-world problems using science and technology 
+college=College life helps students build knowledge and skills 
+exam=Stay confident and prepare well for your exams 
+motivation=Success comes through consistency and hard work 
+success=Success is achieved by dedication and continuous learning 
+friendship=True friendship is one of the greatest treasures 
+love=Love makes life beautiful and meaningful 
+music=Music can improve mood and reduce stress 
+movie=Movies are a great source of entertainment 
+cricket=Cricket is one of the most popular sports in the world 
+football=Football is loved by millions around the globe
+gaming=Gaming improves strategy and problem-solving skills 
+anime=Anime is popular for its unique storytelling and visuals 
+marvel=Marvel movies are famous for superheroes and action 
+travel=Traveling helps explore new cultures and experiences 
+food=Food brings happiness and energy 
+coffee=Coffee boosts energy and focus 
+tea=Tea is one of the most loved beverages worldwide 
+morning=Good morning! Wishing you a productive day 
+night=Good night! Have a peaceful sleep 
+happy=Happiness is found in small moments 
+sad=Everything will get better with time 
+life=Life is a journey filled with learning and experiences 
+dream=Dream big and work hard to achieve your goals
+future=The future belongs to those who believe in themselves 
+motivate me=You are stronger than you think. Keep going 
+who created you=I was created as part of an advanced Java AI chatbot projec
+what can you do=I can chat, answer questions, tell jokes, generate passwords, and much more 
+The chatbot answers AI-related questions using the FAQ knowledge base.
+This feature generates random secure passwords.
+This feature improves user engagement through entertainment.
+The MoodDetector module identifies emotions and provides suitable responses.
+WeatherSimulator demonstrates utility-based chatbot functionality.
+InternetChecker verifies network availability.
+SmartReplyGenerator provides dynamic responses when no predefined answer is found.
